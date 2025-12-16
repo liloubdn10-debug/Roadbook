@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mon Roadbook</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="apple-mobile-web-app-capable" content="yes">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <button id="menuBtn" class="icon-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer">
+      <!-- "Hamburger" -->
+      <span class="hamburger" aria-hidden="true"></span>
+    </button>
+    <div class="topbar-text">
+      <div id="appTitle" class="app-title">Roadbook</div>
+      <div id="pageTitle" class="page-title">Accueil</div>
+    </div>
+  </header>
+
+  <!-- Backdrop -->
+  <div id="backdrop" class="backdrop" hidden></div>
+
+  <!-- Drawer / Sidebar -->
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-title">Menu</div>
+      <button id="closeBtn" class="icon-btn" aria-label="Fermer le menu">✕</button>
+    </div>
+    <nav id="nav" class="nav"></nav>
+    <div class="drawer-footer">
+      <small id="appSubtitle" class="muted"></small>
+    </div>
+  </aside>
+
+  <!-- Main content -->
+  <main id="content" class="content">
+    <div class="card">
+      <p class="muted">Chargement…</p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

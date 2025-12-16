@@ -1,0 +1,105 @@
+{
+  "app": {
+    "title": "Mon Roadbook",
+    "subtitle": "PWA iPhone/iPad • Menu latéral",
+    "defaultSectionId": "accueil"
+  },
+  "sections": [
+    {
+      "id": "accueil",
+      "title": "Accueil",
+      "intro": "Bienvenue ! Mets ici les infos essentielles.",
+      "blocks": [
+        { "type": "title", "text": "Infos clés" },
+        { "type": "list", "items": ["Dates", "Adresse", "Règles importantes"] }
+      ]
+    },
+    {
+      "id": "activites",
+      "title": "Activités",
+      "intro": "Idées et planning.",
+      "blocks": [
+        { "type": "list", "items": ["Activité 1", "Activité 2"] }
+      ]
+    },
+    {
+      "id": "gazette",
+      "title": "Gazette",
+      "intro": "Annonces / infos du jour.",
+      "blocks": [
+        { "type": "text", "text": "Ajoute ici les news." }
+      ]
+    },
+    {
+      "id": "logistique",
+      "title": "Logistique",
+      "intro": "Arrivées, départs, matériel, etc.",
+      "blocks": [
+        { "type": "list", "items": ["Check-in", "Parking", "Matériel à prévoir"] }
+      ]
+    },
+    {
+      "id": "numeros-utiles",
+      "title": "Numéros utiles",
+      "intro": "Contacts importants.",
+      "blocks": [
+        { "type": "cards", "items": [
+          { "title": "Urgences", "text": "112" },
+          { "title": "Taxi", "text": "À compléter" }
+        ]}
+      ]
+    },
+    {
+      "id": "partenaires",
+      "title": "Partenaires",
+      "intro": "Liste des partenaires.",
+      "blocks": [
+        { "type": "list", "items": ["Partenaire A", "Partenaire B"] }
+      ]
+    },
+    {
+      "id": "plan-du-lieu",
+      "title": "Plan du lieu",
+      "intro": "Carte / plan. Tu peux mettre une image.",
+      "blocks": [
+        { "type": "image", "src": "images/plan.png", "alt": "Plan du lieu" },
+        { "type": "text", "text": "Si tu n’as pas encore l’image, supprime ce bloc." }
+      ]
+    },
+    {
+      "id": "restauration",
+      "title": "Restauration",
+      "intro": "Menus, adresses, horaires.",
+      "blocks": [
+        { "type": "list", "items": ["Petit-déj", "Déj", "Dîner"] }
+      ]
+    },
+    {
+      "id": "ski-et-bons-plans",
+      "title": "Ski et bons plans",
+      "intro": "Forfaits, locations, astuces.",
+      "blocks": [
+        { "type": "text", "text": "Ajoute tes bons plans." }
+      ]
+    },
+    {
+      "id": "soirees",
+      "title": "Soirées",
+      "intro": "Programme du soir.",
+      "blocks": [
+        { "type": "list", "items": ["Soirée 1", "Soirée 2"] }
+      ]
+    },
+    {
+      "id": "trusted-people-et-safe-place",
+      "title": "Trusted people et safe place",
+      "intro": "Personnes de confiance + lieux safe.",
+      "blocks": [
+        { "type": "cards", "items": [
+          { "title": "Personne 1", "text": "Téléphone / rôle" },
+          { "title": "Safe place", "text": "Adresse / infos" }
+        ]}
+      ]
+    }
+  ]
+}
